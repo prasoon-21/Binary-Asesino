@@ -40,3 +40,13 @@ Main motive to build this to make easy, simple and clean workflow where you dont
 - **Frontend:** React.js, HTML, CSS  
 - **Backend:** SpringBoot, Java
 - **Other Tools:** PDF libraries, server APIs, etc.  
+
+---
+
+## License & Copyright
+
+© 2024 Binary Asesino. All rights reserved.
+
+**Developer:** Prasoon Mishra
+
+**Important:** No part of this project may be copied, used, modified, or redistributed by anyone other than the project owner. All rights are reserved.
