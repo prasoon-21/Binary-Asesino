@@ -1,0 +1,40 @@
+
+.products{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    border: black solid 2px;
+    border-radius: 15px;
+    width: 100px;
+    margin-left: 5px;
+   
+}
+.job-internshipfinder .job{
+    width:50px;
+    height:50px;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;
+}
+
+.mcpserver .servers{
+    width:50px;
+    height:50px;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;  
+}
+.pdfeditor .pdf{
+    width:50px;
+    height:50px;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;  
+}
+.resumebuilder .resume{
+    width:50px;
+    height:50px;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;  
+}

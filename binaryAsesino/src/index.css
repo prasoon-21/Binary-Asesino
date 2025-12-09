@@ -1,0 +1,147 @@
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background: linear-gradient(#2EA6E2 20%, #003061 70%);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.logo-container {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+}
+.logo-container .BinaryAsesinoLogo {
+    width: 60px;
+    height: 60px;
+}
+
+.memebership {
+    position: fixed;
+    top: 20px;
+    left: 70%;               
+    transform: translateX(-40%); 
+    color: #ffffff;
+    background-color:#2EA6E2;
+;
+    padding: 10px 20px;
+    border: 2px solid #e9e188;
+    border-radius: 14px;
+
+    display: inline-block;
+    text-align: center;
+    z-index: 999;
+}
+
+.memebership:hover{
+    background-color: #eee8a9;
+    color:#220101;
+    border-color: #eee8a9;
+    cursor: pointer;
+}
+
+.setting {
+    position: fixed;
+    top: 0px;
+    right: 15px;          
+    padding: 20px;          
+    z-index: 1000;
+}
+.setting .settingIcon {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+}
+.settingIcon:hover{
+    background-color: #eee8a9;
+    cursor: pointer;
+}  
+.setting button {
+    background: none;    
+    border: none;           
+    padding: 0;            
+    cursor: pointer;
+}
+
+.chatbot .chatbot-icon{
+    position: absolute;
+    right: 140px;
+    margin-top: 50px;
+    width:50px;
+    height:50px;
+    border-radius: 10px;
+    padding: 15px;   
+}
+
+.feedback {
+    position: fixed;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 20px;
+    border: 2px solid #e9e188;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #003061;
+    color: #ffffff;
+    z-index: 1000;
+    transition: all 0.2s ease;
+}
+
+.feedback:hover {
+    background-color: #eee8a9;
+    color: #0a0862;
+    border-color: #eee8a9;
+}
+
+.footer {
+    position: fixed;      
+    bottom: 0;             
+    left: 0;
+    width: 100%;           
+    height: auto;         
+    text-align: center;
+    display: flex;  
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;    
+    border-radius: 10px 10px 0 0;
+    padding: 5 10px;      
+    z-index: 1000;         
+}
+.email-container {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+.footer .email {
+    width: 50px;
+    height: 20px;
+    margin-left: 10px;      
+}
