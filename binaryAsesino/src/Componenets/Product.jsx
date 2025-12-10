@@ -1,7 +1,7 @@
-import pdf from './assets/pdf.svg'
-import server from './assets/server.svg'
-import resume from './assets/resume.svg'
-import job from './assets/job.svg'
+import pdf from '../assets/pdf.svg'
+import server from '../assets/server.svg'
+import resume from '../assets/resume.svg'
+import job from '../assets/job.svg'
 
 function Product(){
     return(

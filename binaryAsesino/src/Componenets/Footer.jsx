@@ -1,4 +1,4 @@
-import emailIcon from './assets/email2.svg';
+import emailIcon from '../assets/email2.svg';
 
 function Footer(){
     return(

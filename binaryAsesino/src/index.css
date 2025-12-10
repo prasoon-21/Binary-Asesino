@@ -99,6 +99,16 @@ body {
     padding: 15px;   
 }
 
+.greeting{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+    color: #ffffff;
+    font-size: 48px;    
+    font-weight: bold;
+}
+
 .feedback {
     position: fixed;
     bottom: 80px;

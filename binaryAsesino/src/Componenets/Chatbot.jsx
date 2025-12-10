@@ -1,4 +1,4 @@
-import chatbot from './assets/chat1.svg'
+import chatbot from '../assets/chat1.svg';
 function Chatbot() {
     return (
         <section>

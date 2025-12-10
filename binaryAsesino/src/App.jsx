@@ -1,11 +1,12 @@
-import Logo from './Logo.jsx'
-import Member from './Member.jsx'
-import Chatbot from './Chatbot.jsx'
-import Setting  from './Setting.jsx'
-import SocialMedia from './SocialMedia.jsx' 
-import Review from './Review.jsx'
-import Product from './Product.jsx'
-import Footer from './Footer.jsx' 
+import Logo from './Componenets/Logo.jsx'
+import Member from './Componenets/Member.jsx'
+import Chatbot from './Componenets/Chatbot.jsx'
+import Setting  from './Componenets/Setting.jsx'
+import SocialMedia from './Componenets/SocialMedia.jsx' 
+import Review from './Componenets/Review.jsx'
+import Product from './Componenets/Product.jsx'
+import Footer from './Componenets/Footer.jsx'
+import './Text/About.jsx' 
 
 
 function App() {
@@ -15,10 +16,12 @@ function App() {
     <Member/>
     <Setting/>
     <Product/>
+    {/* <About/> */}
     <SocialMedia/>
     <Chatbot/>
     <Review/>
     <Footer/>
+    
     </>
   )
 }

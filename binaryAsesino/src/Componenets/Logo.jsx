@@ -1,4 +1,4 @@
-import baLogo from './assets/logo3.svg'
+import baLogo from '../assets/logo3.svg'
 
 function Logo(){
     return(

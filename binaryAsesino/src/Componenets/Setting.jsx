@@ -1,4 +1,4 @@
-import setting from './assets/setting.svg'
+import setting from '../assets/setting.svg'
 function Setting() {
     return(
         <section>
@@ -6,6 +6,7 @@ function Setting() {
                 <button>
                 <img className="settingIcon" src={setting} alt='Setting Logo'/>
                 </button>
+                
             </div>
         </section>
     );
